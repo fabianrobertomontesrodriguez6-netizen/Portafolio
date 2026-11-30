@@ -1,5 +1,15 @@
 [
   {
+    "title": "AutoPlaza - Concesionario",
+    "title_en": "AutoPlaza - Car Dealership",
+    "description": "Concesionario de autos hecho con Symfony 7.4: catálogo de más de 140 autos con búsqueda y filtros, ficha de cada auto con galería y datos del motor, formulario de consultas, registro e inicio de sesión, y panel de administración con roles. Disponible en español, inglés y portugués, con modo claro y oscuro. Para ver el catálogo hay que crear una cuenta.",
+    "description_en": "Car dealership built with Symfony 7.4: a catalog of 140+ cars with search and filters, a detail page for each car with gallery and engine specs, an inquiry form, sign-up and login, and a role-based admin panel. Available in Spanish, English, and Portuguese, with light and dark mode. You need to create an account to browse the catalog.",
+    "tech": ["PHP", "Symfony", "Doctrine", "Twig", "Tailwind CSS", "Stimulus", "SQLite"],
+    "demo": "https://autoplaza.onrender.com/autos",
+    "repo": "https://github.com/fabianrobertomontesrodriguez6-netizen/Sistema",
+    "image": "images/autoplaza.webp"
+  },
+  {
     "title": "Tienda E-commerce",
     "title_en": "E-commerce Store",
     "description": "Tienda online con estética urbana moderna, solo frontend. Con productos, carrito y checkout. Construida 100% con HTML, CSS y JavaScript vanilla.",

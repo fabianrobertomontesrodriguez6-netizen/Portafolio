@@ -47,7 +47,8 @@ Portafolio/
 │   ├── og-image.jpg      # Vista previa al compartir el enlace (1200x630)
 │   ├── favicon-32.png    # Icono de la pestaña
 │   ├── apple-touch-icon.png
-│   ├── ecommerce.webp    # Miniaturas de proyectos
+│   ├── autoplaza.webp    # Miniaturas de proyectos
+│   ├── ecommerce.webp
 │   ├── dashboard_clima.webp
 │   ├── concesionario.webp
 │   └── UCM.webp
