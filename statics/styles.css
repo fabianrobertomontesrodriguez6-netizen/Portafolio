@@ -56,6 +56,7 @@ body {
   transition: background .3s, color .3s;
   -webkit-font-smoothing: antialiased;
 }
+[hidden] { display: none !important; }
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; padding: 0; margin: 0; }
@@ -270,7 +271,7 @@ main { position: relative; z-index: 1; }
 .contact__bg {
   position: absolute;
   top: 0; left: 0; width: 100%; height: 100%;
-  background-image: url('../images/banner.jpg');
+  background-image: url('../images/banner.webp');
   background-size: cover;
   background-position: center;
   filter: blur(4px) brightness(0.85);

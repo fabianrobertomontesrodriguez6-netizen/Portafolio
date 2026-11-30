@@ -5,6 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fabian Roberto Montes Rodriguez | Desarrollador Web e IA</title>
   <meta name="description" content="Portafolio de Fabian Roberto Montes Rodriguez, desarrollador web frontend e IA." />
+  <link rel="canonical" href="https://fabianrobertomontesrodriguez6-netizen.github.io/Portafolio/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Vista previa al compartir (LinkedIn, WhatsApp, Facebook, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="Fabian Montes | Portafolio" />
+  <meta property="og:title" content="Fabian Roberto Montes Rodriguez | Desarrollador Web e IA" />
+  <meta property="og:description" content="Desarrollo web frontend, soluciones de IA y bots para automatizar tareas. Mira mis proyectos y contáctame." />
+  <meta property="og:url" content="https://fabianrobertomontesrodriguez6-netizen.github.io/Portafolio/" />
+  <meta property="og:image" content="https://fabianrobertomontesrodriguez6-netizen.github.io/Portafolio/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Banner de Clip View Digital: Desarrollador Full Stack e IA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fabian Roberto Montes Rodriguez | Desarrollador Web e IA" />
+  <meta name="twitter:description" content="Desarrollo web frontend, soluciones de IA y bots para automatizar tareas." />
+  <meta name="twitter:image" content="https://fabianrobertomontesrodriguez6-netizen.github.io/Portafolio/images/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -137,7 +160,7 @@
       <a href="#servicios" data-i18n="nav.services">Servicios</a>
       <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
       <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
-      <a href="#testimonios" data-i18n="nav.testimonials">Recomendaciones</a>
+      <a href="#testimonios" id="navTestimonials" hidden data-i18n="nav.testimonials">Recomendaciones</a>
       <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       <div class="nav__controls">
         <button id="langToggle" class="lang-toggle" aria-label="Cambiar idioma" title="Español / English">ES</button>
@@ -166,7 +189,7 @@
           </div>
         </div>
         <div class="hero__image-wrap">
-          <img src="images/profile.jpg" alt="Fabian Montes" class="hero__image" />
+          <img src="images/profile.webp" alt="Fabian Montes" width="1000" height="870" class="hero__image" />
         </div>
       </div>
     </section>
@@ -240,8 +263,10 @@
       </div>
     </section>
 
-    <!-- TESTIMONIOS / RECOMENDACIONES LINKEDIN -->
-    <section id="testimonios" class="section">
+    <!-- TESTIMONIOS / RECOMENDACIONES LINKEDIN
+         Oculta por defecto: testimonials.js la muestra solo si
+         database/testimonials.json tiene al menos una recomendación. -->
+    <section id="testimonios" class="section" hidden>
       <div class="container">
         <h2 class="section__title" data-i18n="testimonials.title">Recomendaciones</h2>
         <p class="section__subtitle" data-i18n="testimonials.subtitle">Lo que dicen de mi trabajo en LinkedIn</p>

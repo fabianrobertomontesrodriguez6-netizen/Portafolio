@@ -22,6 +22,15 @@ function escapeHtml(str) {
   }[c]));
 }
 
+// Muestra u oculta la sección y su enlace del menú. Si no hay
+// recomendaciones, la sección no aparece en la página.
+function setTestimonialsVisible(visible) {
+  const section = document.getElementById("testimonios");
+  const navLink = document.getElementById("navTestimonials");
+  if (section) section.hidden = !visible;
+  if (navLink) navLink.hidden = !visible;
+}
+
 // ---------- render ----------
 function renderTestimonials() {
   const container = document.getElementById("testimonialsList");
@@ -29,9 +38,12 @@ function renderTestimonials() {
   if (TESTIMONIALS === null) return; // aún no ha cargado, no pintar nada
 
   if (TESTIMONIALS.length === 0) {
-    container.innerHTML = `<p class="empty-msg">${escapeHtml(t("testimonials.empty"))}</p>`;
+    setTestimonialsVisible(false);
+    container.innerHTML = "";
     return;
   }
+
+  setTestimonialsVisible(true);
 
   container.innerHTML = TESTIMONIALS.map((item) => {
     const role = currentLang === "en" && item.role_en ? item.role_en : (item.role_es || "");
@@ -75,11 +87,9 @@ async function loadTestimonials() {
     renderTestimonials();
   } catch (err) {
     console.error("[testimonials.js] No se pudieron cargar las recomendaciones:", err);
+    // Si falla la carga, se oculta la sección en lugar de mostrar un error.
     TESTIMONIALS = [];
-    const container = document.getElementById("testimonialsList");
-    if (container) {
-      container.innerHTML = `<p class="error-msg">${escapeHtml(t("testimonials.error"))}</p>`;
-    }
+    setTestimonialsVisible(false);
   }
 }
 

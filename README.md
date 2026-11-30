@@ -41,14 +41,16 @@ Portafolio/
 ├── README.md             # Documentación del proyecto
 ├── guia.md               # Bitácora de cambios y tareas realizadas
 │
-├── images/               # Recursos gráficos
-│   ├── profile.jpg       # Foto de perfil (Hero)
-│   ├── logo.jpg          # Logo del proyecto (Tarjeta de proyecto)
-│   ├── banner.jpg        # Banner tecnológico (Fondo de contacto)
-│   ├── ecommerce.jpg     # Thumbnail del proyecto E-commerce
-│   ├── dashboard_clima.png
-│   ├── concecionario.png
-│   └── UCM.png
+├── images/               # Recursos gráficos (WebP optimizados)
+│   ├── profile.webp      # Foto de perfil (Hero)
+│   ├── banner.webp       # Banner tecnológico (Fondo de contacto)
+│   ├── og-image.jpg      # Vista previa al compartir el enlace (1200x630)
+│   ├── favicon-32.png    # Icono de la pestaña
+│   ├── apple-touch-icon.png
+│   ├── ecommerce.webp    # Miniaturas de proyectos
+│   ├── dashboard_clima.webp
+│   ├── concesionario.webp
+│   └── UCM.webp
 │
 ├── database/             # SOLO DATOS (JSON) — editable sin tocar HTML
 │   ├── projects.json     # Proyectos del portafolio
