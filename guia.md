@@ -29,6 +29,21 @@
 
 ---
 
+## Actualización: Asistente virtual (chatbot) open source
+
+### Qué se añadió
+- Chat flotante en la esquina inferior derecha que responde sobre servicios, proyectos, tecnologías, precios y disponibilidad.
+- Lee `database/projects.json`, `skills.json` y `contacts.json`: un proyecto o habilidad nueva en el JSON se vuelve una pregunta que el bot sabe contestar.
+- Flujo "Cotizar proyecto": pide nombre, tipo de proyecto, idea y plazo, y genera el mensaje listo para enviar por WhatsApp o email.
+- Sigue el tema claro/oscuro del sitio (`data-theme`), con el mismo estilo blanco/negro y acento neón.
+- Modo opcional "⚡ IA local" (WebLLM + Qwen2.5 en WebGPU); sin APIs de pago.
+
+### Archivos modificados
+- `bot/chatbot.js`, `bot/chatbot.css`, `bot/knowledge.js` → nuevos.
+- `index.html` → enlaza `bot/chatbot.css` en el `<head>` y los scripts del bot antes de `</body>`.
+
+---
+
 ## Actualización: PHP, Laravel y Symfony en el stack
 
 ### Qué se añadió

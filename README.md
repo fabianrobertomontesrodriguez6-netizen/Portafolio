@@ -17,6 +17,7 @@ Bienvenido a mi portafolio profesional como **Desarrollador Full Stack & Especia
 - **Efectos Visuales CSS:** Uso avanzado de `mask-image`, `mix-blend-mode` y `backdrop-filter` (efecto Iris en la foto de perfil y difuminado en el banner de contacto).
 - **Renderizado Dinámico desde JSON:** Los proyectos, las habilidades, las recomendaciones y los datos de contacto se cargan desde `database/*.json` mediante `fetch`. **Para actualizar el contenido no necesitas tocar el HTML.**
 - **Recomendaciones LinkedIn:** Sección dedicada que embebe publicaciones públicas de LinkedIn mediante iframes oficiales, con enlace de respaldo para cada post.
+- **Asistente Virtual con IA (open source):** Chatbot propio en `bot/` que responde sobre servicios, proyectos y tecnologías leyendo los mismos `database/*.json`, y capta clientes con un flujo de cotización que se envía por WhatsApp o email. Corre 100% en el navegador (sin APIs de pago) y tiene un modo opcional de IA local con WebLLM.
 - **Contactos Dinámicos:** Tarjetas de WhatsApp, Email, GitHub y LinkedIn generadas a partir de `database/contacts.json`. Añadir o quitar un canal es solo editar el JSON.
 
 ---
@@ -58,6 +59,11 @@ Portafolio/
 │   ├── skills.json       # Grupos e iconos de habilidades
 │   ├── testimonials.json # Recomendaciones de LinkedIn
 │   └── contacts.json     # Métodos de contacto (WhatsApp, Email, GitHub, LinkedIn…)
+│
+├── bot/                  # Asistente virtual (chatbot)
+│   ├── chatbot.js        # Motor NLP, widget y modo IA local (WebLLM)
+│   ├── chatbot.css       # Estilos del chat (blanco/negro + neón)
+│   └── knowledge.js      # Respuestas del bot (servicios, precios, saludo…)
 │
 └── statics/              # Lógica y estilos
     ├── projects.js       # Renderiza proyectos desde database/projects.json
