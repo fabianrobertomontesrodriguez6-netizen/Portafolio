@@ -1,5 +1,25 @@
 [
   {
+    "title": "Tablero D&D",
+    "title_en": "D&D Tabletop",
+    "description": "Tablero virtual 3D para Game Masters de Dungeons & Dragons 5e, programado en C++ con raylib. Editor de campañas y personajes con reglas SRD 5.2.1, 18 razas con figuras 3D animadas y equipo visible, mapas con terreno editable, combate por turnos, dados 3D, glosario de reglas y 5 aventuras listas para jugar. Español e inglés, para Windows y Linux, sin instalar nada. Open source (GPL-3.0); cada versión se compila y publica sola con GitHub Actions.",
+    "description_en": "3D virtual tabletop for Dungeons & Dragons 5e Game Masters, written in C++ with raylib. Campaign and character editor with SRD 5.2.1 rules, 18 races with animated 3D figures and visible gear, maps with editable terrain, turn-based combat, 3D dice, a rules glossary and 5 ready-to-play adventures. Spanish and English, for Windows and Linux, no install needed. Open source (GPL-3.0); every version is built and released automatically with GitHub Actions.",
+    "tech": ["C++", "raylib", "CMake", "Blender", "GitHub Actions"],
+    "demo": "https://fabianrobertomontesrodriguez6-netizen.github.io/Florat-Studio/juego.html?id=2",
+    "repo": "https://github.com/fabianrobertomontesrodriguez6-netizen/D-D--Tablero-DM",
+    "image": "images/tablero-dnd.webp"
+  },
+  {
+    "title": "Florat Studio",
+    "title_en": "Florat Studio",
+    "description": "Tienda de juegos y programas gratuitos que creé junto a Brayan Manuel. Catálogo con filtros, página de detalle con el README y las capturas de cada proyecto, botones que descargan siempre la última versión publicada en GitHub Releases, contador de descargas, votos de me gusta / no me gusta guardados en Supabase, donaciones con QvaPay y chatbot de ayuda. Todo el contenido se gestiona desde archivos JSON.",
+    "description_en": "Free games and programs store I built with Brayan Manuel. Filterable catalog, a detail page with each project's README and screenshots, buttons that always download the latest version published on GitHub Releases, a download counter, like / dislike votes stored in Supabase, QvaPay donations and a help chatbot. All content is managed from JSON files.",
+    "tech": ["HTML", "CSS", "JavaScript", "JSON", "GitHub API", "Supabase", "GitHub Pages"],
+    "demo": "https://fabianrobertomontesrodriguez6-netizen.github.io/Florat-Studio/",
+    "repo": "https://github.com/fabianrobertomontesrodriguez6-netizen/Florat-Studio",
+    "image": "images/florat-studio.svg"
+  },
+  {
     "title": "AutoPlaza - Concesionario",
     "title_en": "AutoPlaza - Car Dealership",
     "description": "Concesionario de autos hecho con Symfony 7.4: catálogo de más de 140 autos con búsqueda y filtros, ficha de cada auto con galería y datos del motor, formulario de consultas, registro e inicio de sesión, y panel de administración con roles. Disponible en español, inglés y portugués, con modo claro y oscuro. Para ver el catálogo hay que crear una cuenta.",
